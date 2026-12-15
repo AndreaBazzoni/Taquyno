@@ -184,17 +184,10 @@ export default function App() {
   return (
     <div className="app">
       <header className="topbar">
+        <div className="topbar-main">
         <h1 className="logo">
           <span aria-hidden="true">📒</span> Taquyno
         </h1>
-        <input
-          type="search"
-          className="search"
-          placeholder="Cerca nelle note"
-          aria-label="Cerca nelle note"
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-        />
         <div className="topbar-actions">
           {permission === "default" && (
             <button className="btn" onClick={requestPermission}>
@@ -212,7 +205,8 @@ export default function App() {
             title="Esporta backup (JSON)"
             aria-label="Esporta backup"
           >
-            ⬇️
+            <span aria-hidden="true">⬇️</span>
+            <span className="btn-label">Esporta</span>
           </button>
           <button
             className="icon-btn"
@@ -220,7 +214,8 @@ export default function App() {
             title="Importa backup (JSON)"
             aria-label="Importa backup"
           >
-            ⬆️
+            <span aria-hidden="true">⬆️</span>
+            <span className="btn-label">Importa</span>
           </button>
           <input
             ref={fileRef}
@@ -239,8 +234,10 @@ export default function App() {
             title="Cambia tema"
             aria-label="Cambia tema"
           >
-            {theme === "dark" ? "☀️" : "🌙"}
+            <span aria-hidden="true">{theme === "dark" ? "☀️" : "🌙"}</span>
+            <span className="btn-label">Tema</span>
           </button>
+        </div>
         </div>
       </header>
 
@@ -264,6 +261,9 @@ export default function App() {
       </nav>
 
       <main>
+        <div
+          className={`note-bar ${composing && view !== "archive" ? "composing" : ""} ${view === "archive" ? "search-only" : ""}`}
+        >
         {view !== "archive" && (
           <section className="composer" aria-label="Nuova nota">
             {composing ? (
@@ -286,6 +286,15 @@ export default function App() {
             )}
           </section>
         )}
+        <input
+          type="search"
+          className="search"
+          placeholder="🔍 Cerca nelle note"
+          aria-label="Cerca nelle note"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+        />
+        </div>
 
         {visible.length === 0 && <p className="empty">{emptyText}</p>}
 

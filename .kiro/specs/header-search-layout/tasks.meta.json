@@ -1,0 +1,202 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.2 Move the search input after `div.topbar-main`, as the last child of the header": [
+      {
+        "executionId": "788e54cd-20dd-49f7-95d2-1de7d534dad9",
+        "chatSessionId": "sess_e6ca5760-fe01-4f08-83fd-b9cdb90b75c3",
+        "timestamp": 1797332854295
+      },
+      {
+        "executionId": "788e54cd-20dd-49f7-95d2-1de7d534dad9",
+        "chatSessionId": "sess_e6ca5760-fe01-4f08-83fd-b9cdb90b75c3",
+        "timestamp": 1797333007103
+      }
+    ],
+    "1. Restructure the header markup in App.tsx": [
+      {
+        "executionId": "3272ffba-ac50-493b-b141-b047341b24e8",
+        "chatSessionId": "sess_c8fac36e-708e-4f74-95d1-021f3c53c2e1",
+        "timestamp": 1797333017624
+      },
+      {
+        "executionId": "a5e509f1-3d1b-4383-b689-1dcfcc16625e",
+        "chatSessionId": "sess_b0de235b-34e2-469c-b8c7-c847bf138b0e",
+        "timestamp": 1797333293621
+      }
+    ],
+    "1.1 Wrap the title and the action buttons in a new `div.topbar-main`": [
+      {
+        "executionId": "a5e509f1-3d1b-4383-b689-1dcfcc16625e",
+        "chatSessionId": "sess_b0de235b-34e2-469c-b8c7-c847bf138b0e",
+        "timestamp": 1797333269742
+      },
+      {
+        "executionId": "a5e509f1-3d1b-4383-b689-1dcfcc16625e",
+        "chatSessionId": "sess_b0de235b-34e2-469c-b8c7-c847bf138b0e",
+        "timestamp": 1797333293549
+      }
+    ],
+    "2. Update styles in styles.css": [
+      {
+        "executionId": "0cc1ad52-2883-4b5a-aeeb-5a72394f140a",
+        "chatSessionId": "sess_1dfcc477-63f2-4a24-9f62-20b5e02e188e",
+        "timestamp": 1797333301817
+      },
+      {
+        "executionId": "0cc1ad52-2883-4b5a-aeeb-5a72394f140a",
+        "chatSessionId": "sess_1dfcc477-63f2-4a24-9f62-20b5e02e188e",
+        "timestamp": 1797333320156
+      }
+    ],
+    "2.1 Change `.topbar` to a column layout and add the `.topbar-main` row": [
+      {
+        "executionId": "0cc1ad52-2883-4b5a-aeeb-5a72394f140a",
+        "chatSessionId": "sess_1dfcc477-63f2-4a24-9f62-20b5e02e188e",
+        "timestamp": 1797333325331
+      },
+      {
+        "executionId": "b3d26fc0-8d88-4648-9eaa-72f4d0b961ce",
+        "chatSessionId": "sess_30c9752e-db25-4efa-a7d1-2080940c710a",
+        "timestamp": 1797333405378
+      },
+      {
+        "executionId": "b3d26fc0-8d88-4648-9eaa-72f4d0b961ce",
+        "chatSessionId": "sess_30c9752e-db25-4efa-a7d1-2080940c710a",
+        "timestamp": 1797333421666
+      }
+    ],
+    "2.2 Enlarge the title and make the search bar full width": [
+      {
+        "executionId": "0cc1ad52-2883-4b5a-aeeb-5a72394f140a",
+        "chatSessionId": "sess_1dfcc477-63f2-4a24-9f62-20b5e02e188e",
+        "timestamp": 1797333326986
+      },
+      {
+        "executionId": "798ee470-1348-4cfa-a861-360f9d3b5e90",
+        "chatSessionId": "sess_04b7e9e6-4730-4372-8c04-a01adbf26244",
+        "timestamp": 1797333429682
+      },
+      {
+        "executionId": "798ee470-1348-4cfa-a861-360f9d3b5e90",
+        "chatSessionId": "sess_04b7e9e6-4730-4372-8c04-a01adbf26244",
+        "timestamp": 1797333460444
+      }
+    ],
+    "2.3 Enlarge the header buttons with rules scoped to `.topbar`": [
+      {
+        "executionId": "0cc1ad52-2883-4b5a-aeeb-5a72394f140a",
+        "chatSessionId": "sess_1dfcc477-63f2-4a24-9f62-20b5e02e188e",
+        "timestamp": 1797333327717
+      },
+      {
+        "executionId": "0397cfe4-b8a4-462f-be67-5372434d512f",
+        "chatSessionId": "sess_b6c5293d-410c-4b19-b4c8-8d0ad8f53347",
+        "timestamp": 1797333468284
+      },
+      {
+        "executionId": "0397cfe4-b8a4-462f-be67-5372434d512f",
+        "chatSessionId": "sess_b6c5293d-410c-4b19-b4c8-8d0ad8f53347",
+        "timestamp": 1797333487445
+      }
+    ],
+    "3. Checkpoint: verify build and visual result": [
+      {
+        "executionId": "0cc1ad52-2883-4b5a-aeeb-5a72394f140a",
+        "chatSessionId": "sess_1dfcc477-63f2-4a24-9f62-20b5e02e188e",
+        "timestamp": 1797333331002
+      },
+      {
+        "executionId": "0cc1ad52-2883-4b5a-aeeb-5a72394f140a",
+        "chatSessionId": "sess_1dfcc477-63f2-4a24-9f62-20b5e02e188e",
+        "timestamp": 1797333397276
+      }
+    ],
+    "4.1 Set up Vitest and React Testing Library": [
+      {
+        "executionId": "0cc1ad52-2883-4b5a-aeeb-5a72394f140a",
+        "chatSessionId": "sess_1dfcc477-63f2-4a24-9f62-20b5e02e188e",
+        "timestamp": 1797333333158
+      },
+      {
+        "executionId": "b3d26fc0-8d88-4648-9eaa-72f4d0b961ce",
+        "chatSessionId": "sess_30c9752e-db25-4efa-a7d1-2080940c710a",
+        "timestamp": 1797333405328
+      },
+      {
+        "executionId": "69fb446f-3e3a-431d-890c-cc3fb49e3006",
+        "chatSessionId": "sess_9c5fccec-332f-4982-a6e1-6da03d1d3741",
+        "timestamp": 1797333496620
+      },
+      {
+        "executionId": "69fb446f-3e3a-431d-890c-cc3fb49e3006",
+        "chatSessionId": "sess_9c5fccec-332f-4982-a6e1-6da03d1d3741",
+        "timestamp": 1797333499899
+      },
+      {
+        "executionId": "a949d383-646a-4202-bfc6-3a3a9e586b09",
+        "chatSessionId": "sess_7cca1b3e-7795-4151-b7d4-49574f1f976a",
+        "timestamp": 1797333693718
+      },
+      {
+        "executionId": "21e80d6f-a2fd-48f0-9caa-b664994a298a",
+        "chatSessionId": "sess_7160287a-6730-4b0b-8c10-0a1cb4fe325e",
+        "timestamp": 1797333726157
+      },
+      {
+        "executionId": "8c6b3f72-3bc3-483a-a663-dae95a867423",
+        "chatSessionId": "sess_844549c7-aa95-4a4c-a03f-d9ea3bf6359e",
+        "timestamp": 1797333828165
+      },
+      {
+        "executionId": "8c6b3f72-3bc3-483a-a663-dae95a867423",
+        "chatSessionId": "sess_844549c7-aa95-4a4c-a03f-d9ea3bf6359e",
+        "timestamp": 1797333831017
+      }
+    ],
+    "4.2 Test DOM order and accessibility of the header": [
+      {
+        "executionId": "69fb446f-3e3a-431d-890c-cc3fb49e3006",
+        "chatSessionId": "sess_9c5fccec-332f-4982-a6e1-6da03d1d3741",
+        "timestamp": 1797333496656
+      },
+      {
+        "executionId": "21e80d6f-a2fd-48f0-9caa-b664994a298a",
+        "chatSessionId": "sess_7160287a-6730-4b0b-8c10-0a1cb4fe325e",
+        "timestamp": 1797333726200
+      },
+      {
+        "executionId": "9ef19e4e-54cc-4b27-a3db-53c947197c43",
+        "chatSessionId": "sess_61b1a519-a1ca-47d3-a4ea-091739b4d4ed",
+        "timestamp": 1797333783768
+      },
+      {
+        "executionId": "8c6b3f72-3bc3-483a-a663-dae95a867423",
+        "chatSessionId": "sess_844549c7-aa95-4a4c-a03f-d9ea3bf6359e",
+        "timestamp": 1797333828283
+      }
+    ],
+    "4.3 Test that typing in the search bar filters notes": [
+      {
+        "executionId": "69fb446f-3e3a-431d-890c-cc3fb49e3006",
+        "chatSessionId": "sess_9c5fccec-332f-4982-a6e1-6da03d1d3741",
+        "timestamp": 1797333496689
+      },
+      {
+        "executionId": "9ef19e4e-54cc-4b27-a3db-53c947197c43",
+        "chatSessionId": "sess_61b1a519-a1ca-47d3-a4ea-091739b4d4ed",
+        "timestamp": 1797333783837
+      },
+      {
+        "executionId": "8c6b3f72-3bc3-483a-a663-dae95a867423",
+        "chatSessionId": "sess_844549c7-aa95-4a4c-a03f-d9ea3bf6359e",
+        "timestamp": 1797333828118
+      },
+      {
+        "executionId": "8c6b3f72-3bc3-483a-a663-dae95a867423",
+        "chatSessionId": "sess_844549c7-aa95-4a4c-a03f-d9ea3bf6359e",
+        "timestamp": 1797333828358
+      }
+    ]
+  }
+}
